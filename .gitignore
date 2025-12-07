@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+news_output.json
+news_summary.md

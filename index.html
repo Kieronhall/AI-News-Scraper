@@ -1,0 +1,670 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>AI News Aggregator</title>
+        <style>
+            :root {
+                --bg-color: #121212;
+                --card-bg: #1e1e1e;
+                --text-primary: #e0e0e0;
+                --text-secondary: #a0a0a0;
+                --accent: #bb86fc;
+                --hover-bg: #2c2c2c;
+            }
+            body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                background-color: var(--bg-color);
+                color: var(--text-primary);
+                margin: 0;
+                padding: 20px;
+                line-height: 1.6;
+            }
+            .container {
+                max_width: 1200px;
+                margin: 0 auto;
+            }
+            header {
+                text-align: center;
+                margin-bottom: 40px;
+                padding: 20px 0;
+                border-bottom: 1px solid #333;
+            }
+            h1 {
+                font-size: 2.5rem;
+                margin: 0;
+                color: var(--accent);
+            }
+            .date {
+                color: var(--text-secondary);
+                font-size: 1.1rem;
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+                gap: 20px;
+            }
+            .card {
+                background-color: var(--card-bg);
+                border-radius: 12px;
+                padding: 20px;
+                transition: transform 0.2s, background-color 0.2s;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                text-decoration: none;
+                color: inherit;
+                border: 1px solid transparent;
+            }
+            .card:hover {
+                transform: translateY(-5px);
+                background-color: var(--hover-bg);
+                border-color: var(--accent);
+            }
+            .card-title {
+                font-size: 1.2rem;
+                margin: 0 0 10px 0;
+                font-weight: 600;
+                color: var(--text-primary);
+            }
+            .card-meta {
+                font-size: 0.85rem;
+                color: var(--text-secondary);
+                margin-top: 15px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            .source-tag {
+                background-color: #333;
+                padding: 4px 8px;
+                border-radius: 4px;
+                font-weight: 500;
+            }
+            footer {
+                text-align: center;
+                margin-top: 50px;
+                color: var(--text-secondary);
+                font-size: 0.9rem;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1>AI News Aggregator</h1>
+                <p class="date">Latest updates as of 2025-12-07</p>
+            </header>
+            <div class="grid">
+    
+                <a href="https://techcrunch.com/2025/12/05/spacex-reportedly-in-talks-for-secondary-sale-at-800b-valuation-which-would-make-it-americas-most-valuable-private-company/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">SpaceX reportedly in talks for secondary sale at $800B valuation, which would make it America’s most valuable private company</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-07</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Meta acquires AI device startup Limitless</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-07</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/03/andy-jassy-says-amazons-nvidia-competitor-chip-is-already-a-multi-billion-dollar-business/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Andy Jassy says Amazon’s Nvidia competitor chip is already a multibillion-dollar business</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-07</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/03/end-to-end-encrypted-smart-toilet-camera-is-not-actually-end-to-end-encrypted/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">‘End-to-end encrypted’ smart toilet camera is not actually end-to-end encrypted</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-07</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/03/company-backed-by-donald-trump-jr-s-firm-nabs-620m-government-contract/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Company backed by Donald Trump Jr.’s firm nabs $620M government contract</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-07</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/02/youtube-releases-its-first-ever-recap-of-videos-youve-watched/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">YouTube releases its first-ever recap of videos you’ve watched</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-07</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/02/amazon-releases-an-impressive-new-ai-chip-and-teases-a-nvidia-friendly-roadmap/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Amazon releases an impressive new AI chip and teases an Nvidia-friendly roadmap</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-07</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/06/pat-gelsinger-wants-to-save-moores-law-with-a-little-help-from-the-feds/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Pat Gelsinger wants to save Moore’s Law, with a little help from the Feds</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-06T16:18:51-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.theguardian.com/technology/2025/dec/06/ai-research-papers" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Artificial intelligence research has a slop problem</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-06T15:07:20Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.windowscentral.com/artificial-intelligence/openai-chatgpt/judge-forces-openai-to-produce-20-million-chat-logs-in-copyright-lawsuit" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">OpenAI must hand over 20M ChatGPT logs in New York Times lawsuit</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-05T21:03:02Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.science.org/doi/10.1126/science.aea3884" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">The levers of political persuasion with conversational artificial intelligence</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-05T19:44:52Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.fastcompany.com/91446331/amazon-byron-cook-ai-artificial-intelligence-automated-reasoning-neurosymbolic-hallucination-logic" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">The Amazon scientist using automated reasoning to kill AI hallucinations</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-05T19:15:39Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/05/ex-googlers-yoodli-triples-valuation-to-300m-with-ai-built-to-assist-not-replace-people/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Ex-Googler’s Yoodli triples valuation to $300M+ with AI built to assist, not replace, people</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-05T15:43:58-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/05/ai-synthetic-research-startup-aaru-raised-a-series-a-at-a-1b-headline-valuation/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Sources: AI synthetic research startup Aaru raised a Series A at a $1B ‘headline’ valuation</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-05T15:38:59-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/video/aws-needs-you-to-believe-in-ai-agents/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">AWS needs you to believe in AI agents</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-05T14:00:00-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/05/meta-acquires-ai-device-startup-limitless/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Meta acquires AI device startup Limitless</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-05T13:02:13-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/05/chatgpts-user-growth-has-slowed-report-finds/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">ChatGPT’s user growth has slowed, report finds</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-05T12:06:03-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://futurism.com/artificial-intelligence/grok-doxxing" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Elon Musk's Grok AI Is Doxxing Home Addresses of Everyday People</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-05T11:41:29Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/podcast/nothing-wants-your-money-aws-wants-your-trust-and-spotify-wants-your-data/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Nothing wants your money, AWS wants your trust, and Spotify wants your data</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-05T10:20:36-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/05/aws-reinvent-was-an-all-in-pitch-for-ai-customers-might-not-be-ready/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">AWS re:Invent was an all-in pitch for AI. Customers might not be ready.</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-05T10:05:35-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/05/the-new-york-times-is-suing-perplexity-for-copyright-infringement/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">The New York Times is suing Perplexity for copyright infringement</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-05T08:03:59-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/05/meta-signs-commercial-ai-data-agreements-with-publishers-to-offer-real-time-news-on-meta-ai/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Meta signs commercial AI data agreements with publishers to offer real-time news on Meta AI</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-05T07:27:37-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.science.org/doi/10.1126/science.aea3884" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">The levers of political persuasion with conversational artificial intelligence</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-04T22:21:35Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-agentic-ai-wipes-users-entire-hard-drive-without-permission-after-misinterpreting-instructions-to-clear-a-cache-i-am-deeply-deeply-sorry-this-is-a-critical-failure-on-my-part" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Google Antigravity wipes user's HDD</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-04T21:19:45Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.forbes.com/sites/naveenjoshi/2022/03/25/chasing-the-myth-why-achieving-artificial-general-intelligence-may-be-a-pipe-dream/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Chasing the Myth: Achieving Artificial General Intelligence May Be a Pipe Dream</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-04T18:41:58Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.technologyreview.com/2022/04/22/1050394/artificial-intelligence-for-the-people/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">A New Vision of Artificial Intelligence for the People</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-04T18:27:40Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://futurism.com/artificial-intelligence/grok-doxxing" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Elon Musk's Grok AI Is Doxxing Home Addresses of Everyday People</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-04T17:51:13Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/nvidia-lobbies-white-house-and-wins-loosened-ai-gpu-export-control-to-china-u-s-lawmakers-reportedly-reject-gain-ai-act" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Nvidia lobbies White House and wins loosened AI GPU export control to China</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-04T17:31:06Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/04/chicago-tribune-sues-perplexity/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Chicago Tribune sues Perplexity</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-04T17:20:59-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/04/all-the-biggest-news-from-aws-big-tech-show-reinvent-2025/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">All the biggest news from AWS’ big tech show re:Invent 2025</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-04T17:17:08-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/04/micro1-a-scale-ai-competitor-touts-crossing-100m-arr/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Micro1, a Scale AI competitor, touts crossing $100M ARR</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-04T14:45:31-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.nytimes.com/2025/11/25/us/prosecutor-artificial-intelligence-errors-lawyers-california.html" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">AI slope keeps a man in jail</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-04T12:50:32Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/04/anthropic-ceo-weighs-in-on-ai-bubble-talk-and-risk-taking-among-competitors/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Anthropic CEO weighs in on AI bubble talk and risk-taking among competitors</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-04T12:22:59-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/04/meta-centralizes-facebook-and-instagram-support-tests-ai-support-assistant/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Meta centralizes Facebook and Instagram support, tests AI support assistant</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-04T09:00:00-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/googles-agentic-ai-wipes-users-entire-hard-drive-without-permission-after-misinterpreting-instructions-to-clear-a-cache-i-am-deeply-deeply-sorry-this-is-a-critical-failure-on-my-part" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Google's Agentic AI wipes user's HDD</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-04T08:55:32Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/04/meta-reportedly-plans-to-slash-metaverse-budget-by-up-to-30/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Meta reportedly plans to slash Metaverse budget by up to 30%</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-04T08:08:27-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/04/anthropic-signs-200m-deal-to-bring-its-llms-to-snowflakes-customers/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Anthropic signs $200M deal to bring its LLMs to Snowflake’s customers</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-04T06:22:03-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/04/eu-investigating-meta-over-policy-change-that-bans-rival-ai-chatbots-from-whatsapp/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">EU investigating Meta over policy change that bans rival AI chatbots from WhatsApp</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-04T06:02:28-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/04/ai-finds-its-way-into-apples-top-apps-of-the-year/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">AI finds its way into Apple’s top apps of the year</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-04T06:00:00-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/04/nexus-isnt-going-all-in-on-ai-keeping-its-new-700m-fund-balanced-with-india-bets/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Nexus isn’t going all in on AI, keeping half of its new $700M fund for India startups</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-04T03:00:00-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.theguardian.com/technology/ng-interactive/2025/dec/02/jared-kaplan-artificial-intelligence-train-itself" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">'The biggest decision yet': Jared Kaplan on allowing AI to train itself</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-03T23:36:29Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.theguardian.com/society/2025/dec/03/gp-doctors-health-uk-artificial-intelligence-study" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">'From taboo to tool': 30% of GPs in UK use AI tools in patient consultations</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-03T22:26:46Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5728702" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Some Economics of Artificial Super Intelligence</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-03T20:10:51Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/03/meta-poaches-apple-design-exec-alan-dye-to-lead-new-creative-studio-in-reality-labs/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Meta poaches Apple design exec Alan Dye to lead new creative studio in Reality Labs</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-03T15:37:26-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/03/andy-jassy-says-amazons-nvidia-competitor-chip-is-already-a-multi-billion-dollar-business/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Andy Jassy says Amazon’s Nvidia competitor chip is already a multibillion-dollar business</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-03T14:01:13-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.nature.com/articles/s41467-025-65836-3" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Artificial Intelligence for Quantum Computing</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-03T13:53:32Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/03/wordpresss-vibe-coding-experiment-telex-has-already-been-put-to-real-world-use/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">WordPress’s vibe-coding experiment, Telex, has already been put to real-world use</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-03T12:36:47-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/03/vcs-deploy-kingmaking-strategy-to-crown-ai-winners-in-their-infancy/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">VCs deploy ‘kingmaking’ strategy to crown AI winners in their infancy</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-03T12:24:12-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://www.theverge.com/ai-artificial-intelligence/836335/anthropic-societal-impacts-team-ai-claude-effects" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">The team reckoning with AI's effect on humans – With Sonnet Reflection</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-03T11:45:47Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/03/anthropic-hires-lawyers-as-it-preps-for-ipo/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Anthropic hires lawyers as it preps for IPO</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-03T09:42:37-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/03/aws-doubles-down-on-custom-llms-with-features-meant-to-simplify-model-creation/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">AWS doubles down on custom LLMs with features meant to simplify model creation</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-03T08:30:00-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/03/another-bid-to-block-state-ai-regulation-has-failedfor-now/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Another bid to block state AI regulation has failed… for now</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-03T08:06:35-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/03/google-photos-2025-recap-turns-to-gemini-to-find-your-highlights/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Google Photos’ 2025 Recap turns to Gemini to find your highlights</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-03T08:00:00-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://policeandsecuritynews.com/2025/10/28/artificial-intelligence-and-the-future-of-policing/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Artificial Intelligence and the Future of Policing</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">Hacker News</span>
+                        <span>2025-12-03T05:05:50Z</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/02/amazon-challenges-competitors-with-on-premises-nvidia-ai-factories/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Amazon challenges competitors with on-premises Nvidia ‘AI Factories’</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-02T16:43:37-08:00</span>
+                    </div>
+                </a>
+        
+                <a href="https://techcrunch.com/2025/12/02/google-tests-merging-ai-overviews-with-ai-mode/" target="_blank" class="card">
+                    <div>
+                        <h2 class="card-title">Google tests merging AI Overviews with AI Mode</h2>
+                    </div>
+                    <div class="card-meta">
+                        <span class="source-tag">TechCrunch AI</span>
+                        <span>2025-12-02T14:26:34-08:00</span>
+                    </div>
+                </a>
+        
+            </div>
+            <footer>
+                <p>Generated by AI News Scraper</p>
+            </footer>
+        </div>
+    </body>
+    </html>
+    
